@@ -14,7 +14,7 @@
 
 ---
 
-## About the Project
+## Project Scope
 
 **LocalCart** is a simplified multi-vendor shopping and delivery platform designed to connect customers with local shops and delivery drivers through a unified digital ecosystem.
 
