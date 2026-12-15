@@ -1,0 +1,59 @@
+
+.scroll-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: #101010;
+  color: white;
+}
+
+.scroll-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.scroll-slide {
+  position: absolute;
+  width: min(100%, 850px);
+  text-align: center;
+  visibility: hidden;
+  opacity: 0;
+}
+
+.slide-number {
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: 14px;
+  letter-spacing: 4px;
+  color: #888;
+}
+
+.scroll-slide h1 {
+  font-size: clamp(2.5rem, 6vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.scroll-slide p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.7;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .scroll-container {
+    padding: 24px;
+  }
+}

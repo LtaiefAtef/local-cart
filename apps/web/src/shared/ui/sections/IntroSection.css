@@ -16,7 +16,7 @@
 .hero::after {
     content: "";
     position: absolute;
-    width: 100%;
+    width: 100vw;
     height: 4rem;
     bottom:-1rem;
     background:linear-gradient(90deg, #C4B5FD, #E9D5FF);
