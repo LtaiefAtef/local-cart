@@ -73,7 +73,7 @@ export default function InfoSection() {
         trigger: sectionRef.current,
         pin: true,
         start: "top top",
-        end: "+=5000",
+        end:`${800 * 4}`,
         scrub: true,
         anticipatePin: 1,
         invalidateOnRefresh: true,
@@ -142,6 +142,7 @@ export default function InfoSection() {
 
   return (
     <section className="info-section" ref={sectionRef}>
+
       <div className="info-section-counter">
         <div className="step">1</div>
         <div className="step">2</div>
@@ -170,7 +171,7 @@ export default function InfoSection() {
             Follow your order live, from the shop to your doorstep.
           </p>
         </div>
-        {/* another slide  */}
+        
         <div className="scroll-slide">
           <h1>Connect with your community.</h1>
           <p>

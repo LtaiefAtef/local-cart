@@ -1,0 +1,83 @@
+/* ---------- Violet tokens (match your Card2Background palette) ---------- */
+.rights {
+  --violet-600: #6c4fe0;
+  --violet-300: #c4b5fd;
+  --rights-bg: #1f1550;
+  --rights-text: #d9d0ff;
+  --rights-muted: #a99bec;
+
+  background: var(--rights-bg);
+  border-top: 3px solid var(--violet-600);
+  color: var(--rights-text);
+  padding: 1.25rem 1.5rem;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+.rights *,
+.rights *::before,
+.rights *::after {
+  box-sizing: border-box;
+}
+
+.rights__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.rights__copy {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.rights__copy strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.rights__demo {
+  display: block;
+  color: var(--rights-muted);
+  font-size: 0.8rem;
+}
+
+.rights__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rights__links a {
+  color: var(--rights-text);
+  font-size: 0.9rem;
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.rights__links a:hover {
+  color: #fff;
+  border-bottom-color: var(--violet-300);
+}
+
+.rights__links a:focus-visible {
+  outline: 2px solid var(--violet-300);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+@media (max-width: 600px) {
+  .rights__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

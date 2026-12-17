@@ -9,7 +9,6 @@
     background: url("../../../assets/primary-background.png") no-repeat ;
     background-size:cover;
     background-position-y: -5vw ;
-    isolation:isolate;
     box-shadow: 0 15px 6px -2px linear-gradient(90deg, #C4B5FD, #E9D5FF);
     z-index: 2;
 }
