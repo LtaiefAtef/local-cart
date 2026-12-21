@@ -7,7 +7,7 @@ import { useGSAP } from "@gsap/react";
 gsap.registerPlugin(useGSAP)
 
 const NAV_LINKS = [
-    { to: "/catalog", text: "Shops" },
+    { to: "/catalog", text: "Catalog" },
     { to: "/delivery", text: "Delivery" },
     { to: "/inventory", text: "Inventory" },
     { to: "/notifications", text: "Notifications" },

@@ -3,6 +3,7 @@ import App from "./App";
 import Login from "./pages/auth/Login";
 import Home from "./pages/landing/Home";
 import SignUp from "./pages/auth/SignUp";
+import Catalog from "./pages/catalog/Catalog";
 
 // Navbar links, filtered by the logged-in user's role
 export const navItems : { to: string; label: string; roles: any[] }[] = [
@@ -26,6 +27,10 @@ const routes = createBrowserRouter([
             {
                 path:"signup",
                 element: <SignUp />
+            },
+            {
+                path:"catalog",
+                element: <Catalog />
             }
         ]
     },
