@@ -10,7 +10,6 @@ export interface Product {
   stock: number;
   rating: number;
 }
-
 export const products: Product[] = [
   {
     id: 1,
