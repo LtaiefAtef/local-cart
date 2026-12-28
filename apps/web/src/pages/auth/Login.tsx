@@ -4,8 +4,8 @@ import { useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import "./Login.css";
-import { Link } from "react-router";
-
+import { Link, useNavigate, useNavigation } from "react-router";
+import { Users } from "../../shared/ui/DummyData/authentication";
 gsap.registerPlugin(useGSAP);
 
 export default function Login() {
@@ -13,7 +13,7 @@ export default function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [remember, setRemember] = useState(false);
-
+  const navigate = useNavigate();
   // One orchestrated entrance: card rises in, image panel slides in,
   // then the form elements appear one after another.
   useGSAP(
@@ -61,8 +61,13 @@ export default function Login() {
 
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    // TODO: connect to your backend / Keycloak login here
-    console.log({ email, remember });
+    let em : any = email; let p : any = password;
+    const result = Users.filter((u) => u.email == em && u.password == p )
+    if (result.length == 1) {
+      localStorage.setItem("user", JSON.stringify(Users[0]))
+      return navigate("/catalog");
+    };
+    alert("Error please verify your fields");
   }
 
   return (

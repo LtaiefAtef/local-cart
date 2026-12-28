@@ -1,42 +1,7 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router";
 import "./ProductDescription.css";
-
-type Product = {
-    id: number | string;
-    name: string;
-    image: string;
-    price: number;
-    rating: number;
-    category: string;
-    description: string;
-    // NEW fields to add to your data
-    stock: string;
-    highlights: string[];
-    delivery: { fee: number; time: string; area: string; returns: string };
-    plans: { months: number; interest: number }[]; // 0.03 = 3% on the total
-};
-
-// Placeholder: replace with your own data
-const products: Product[] = [
-    {
-        id: 1,
-        name: "Lorem Ipsum Product",
-        image: "",
-        price: 1200,
-        rating: 4.5,
-        category: "Electronics",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-        stock: "Lorem ipsum: in stock",
-        highlights: ["Lorem ipsum dolor sit amet", "Consectetur adipiscing elit", "Sed do eiusmod tempor"],
-        delivery: { fee: 7, time: "Lorem: 2 to 4 days", area: "Lorem: all of Tunisia", returns: "Lorem: 7-day returns" },
-        plans: [
-            { months: 3, interest: 0.03 },
-            { months: 6, interest: 0.06 },
-            { months: 12, interest: 0.12 },
-        ],
-    },
-];
+import { products, type Product } from "../../shared/ui/DummyData/catalog";
 
 const dt = (n: number) => `${n.toFixed(3)} DT`;
 
