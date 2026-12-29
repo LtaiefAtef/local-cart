@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 .catalog-container{
     width: 100vw;
-    height: calc(100vh - 105px);
     display: flex;
     padding-bottom: 20px;
     background: linear-gradient(90deg, #e0b5fd, #E9D5FF);
@@ -24,6 +23,7 @@
     display: flex;
     width: 100%;
     flex-wrap: wrap;
+    height: fit-content;
     justify-content: center;
     gap: 20px;
 }
@@ -36,6 +36,7 @@
     gap: 10px;
     width: 300px;
     background: #f1ebff;
+    scale: 0.9;
 }
 .product img {
     object-fit: cover;

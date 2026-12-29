@@ -1,0 +1,9 @@
+.admin-container {
+    height:500vh;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background: purple;
+  margin: 5px;
+}
