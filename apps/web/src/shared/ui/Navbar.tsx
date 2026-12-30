@@ -15,11 +15,6 @@ const NAV_LINKS = [
     { to: "/support", text: "Support" },
     { to: "/admin", text: "Admin" },
     ];
-// Nested component for navigation links to avoid repetition
-function NavLinks({ className="links" } : { className?: string, textAnimation?: string }) {
-    return <div className={className}>{NAV_LINKS.map((link,index)=><NavLink key={index} className="text" to={link.to}>{link.text}</NavLink>)}</div>
-}
-
 export default function Navbar() {
     // Gsap animations for texts 
     const containerRef = useRef(null);
@@ -67,6 +62,11 @@ export default function Navbar() {
     );
     // Animations
     const [hamburgClicked, setHamburgClicked] = useState(false);
+    // Nested component for navigation links to avoid repetition
+    function NavLinks({ className="links" } : { className?: string, textAnimation?: string }) {
+        return <div className={className}>{NAV_LINKS.map((link,index)=><NavLink key={index} className="text" to={link.to} onClick={()=>setHamburgClicked(false)}>{link.text}</NavLink>)}</div>
+    }
+
     return (
         <nav className="navbar" ref={containerRef}>
             <NavLink to="/">
