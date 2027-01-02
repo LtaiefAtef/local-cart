@@ -1,0 +1,79 @@
+.overview-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.admin-dashboard {
+  height: 120vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.admin-container .header {
+  background-color: rgb(242, 240, 255);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  padding: 20px;
+  h1 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(154, 117, 255);
+  }
+
+  small {
+    color: rgb(87, 55, 206);
+    font-weight: bold;
+  }
+
+}
+
+.admin-dashboard-container { 
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 90%;
+  height: 90%;
+  background-color: rgb(242, 240, 255);
+  border-radius: 15px;
+  padding: 15px;
+}
+.admin-dashboard-container .dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 40%;
+  .item-1, .item-2, .item-3 {
+    border-radius: 15px;
+    width: calc(33.33% - 20px);
+    height: calc(100% - 40px);
+    background-color: rgb(255, 255, 255);
+    margin: 10px;
+    padding-inline: 20px;
+    padding-block: 20px;
+  }
+  .item-3 {
+    width: 20%;
+  }
+}
+.admin-dashboard-container .dashboard-main {
+  width: 100%;
+  height: 60%;
+  display: flex;
+  gap: 10px;
+  .item-1, .item-2 {
+    background-color: white;
+    border-radius: 15px;
+    padding: 10px;
+  }
+  .item-1 {
+    width: 60%;
+  }
+  .item-2 {
+    width: 40%;
+    display: flex;
+    align-items: flex-end;
+  }
+}
+

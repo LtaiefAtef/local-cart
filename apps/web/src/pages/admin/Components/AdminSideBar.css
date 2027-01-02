@@ -1,0 +1,133 @@
+.admin-sidebar-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+.sidebar-header {
+    margin-top: 20px;
+}
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #777386;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.sidebar-link img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.sidebar-link:hover {
+    background-color: #f3efff;
+    color: #8956ff;
+}
+
+.sidebar-link:hover img {
+    transform: scale(1.1);
+}
+
+.sidebar-link.active {
+    background-color: #eee7ff;
+    color: #8956ff;
+    font-weight: 600;
+}
+
+.sidebar-link.active img {
+    transform: scale(1.05);
+}
+
+.sidebar-authentication {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    padding-top: 20px;
+    border-top: 1px solid #eeeaf8;
+    margin-bottom: 20px;
+}
+
+/* USER PROFILE */
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8956ff, #b69aff);
+    color: white;
+}
+
+.avatar p {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.username {
+    color: #393448;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* LOGOUT */
+
+.user-logout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 14px;
+    border-radius: 10px;
+    color: #777386;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.user-logout span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.user-logout img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.user-logout:hover {
+    background-color: #fff0f0;
+    color: #e05252;
+}
+
+.user-logout:hover img {
+    transform: translateX(3px);
+}
